@@ -13,7 +13,7 @@
 ## 1. Configurar proyecto y región
 
 ```bash
-gcloud config set project project-962d2332-8a63-46b3-92e
+gcloud config set project project-f595438b-e3f7-4aa0-b67
 gcloud config set run/region us-central1
 
 # Habilitar APIs necesarias
@@ -37,15 +37,15 @@ gcloud auth configure-docker us-central1-docker.pkg.dev
 ```bash
 cd backend
 
-docker build -t us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/backend:latest .
-docker push us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/backend:latest
+docker build -t us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/backend:latest .
+docker push us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/backend:latest
 ```
 
 ## 4. Desplegar backend en Cloud Run
 
 ```bash
 gcloud run deploy cxr-backend \
-  --image us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/backend:latest \
+  --image us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/backend:latest \
   --region us-central1 \
   --cpu 2 \
   --memory 4Gi \
@@ -74,17 +74,17 @@ La URL del backend ya no se hornea en el bundle: se pasa como env var de runtime
 cd ../frontend-next
 
 docker build \
-  -t us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/frontend:latest \
+  -t us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/frontend:latest \
   .
 
-docker push us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/frontend:latest
+docker push us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/frontend:latest
 ```
 
 ## 6. Desplegar frontend en Cloud Run
 
 ```bash
 gcloud run deploy cxr-frontend \
-  --image us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/frontend:latest \
+  --image us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/frontend:latest \
   --region us-central1 \
   --cpu 1 \
   --memory 512Mi \

@@ -3,11 +3,11 @@ steps:
     args:
       - 'build'
       - '-t'
-      - 'us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/frontend:latest'
+      - 'us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/frontend:latest'
       - '.'
 
 images:
-  - 'us-central1-docker.pkg.dev/project-962d2332-8a63-46b3-92e/cxr/frontend:latest'
+  - 'us-central1-docker.pkg.dev/project-f595438b-e3f7-4aa0-b67/cxr/frontend:latest'
 
 options:
   machineType: 'E2_HIGHCPU_8'

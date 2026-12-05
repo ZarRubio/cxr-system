@@ -130,7 +130,7 @@ cd cxr-system
 Los checkpoints **no están en git**. Descárgalos a `backend/artifacts/`:
 `sprint4ml_v1.pt`, `sprint4ml_v2.pt`, `ensemble_config.json`, `model_config_14.json`,
 `thresholds_14.json`, `labels_14.json`. En producción se descargan desde GCS en el CI/CD
-(bucket `cxr-model-artifacts-730619653471`).
+(bucket `cxr-model-artifacts-245304187636`).
 
 ### 2. Desarrollo (sin Docker)
 
@@ -272,10 +272,10 @@ del deploy necesita permiso de lectura sobre él:
 
 ```bash
 gcloud storage cp backend/artifacts/{sprint4ml_v1.pt,sprint4ml_v2.pt,ensemble_config.json,model_config_14.json,thresholds_14.json,labels_14.json} \
-  gs://cxr-model-artifacts-730619653471/artifacts/
+  gs://cxr-model-artifacts-245304187636/artifacts/
 
-gcloud storage buckets add-iam-policy-binding gs://cxr-model-artifacts-730619653471 \
-  --member="serviceAccount:github-actions@project-962d2332-8a63-46b3-92e.iam.gserviceaccount.com" \
+gcloud storage buckets add-iam-policy-binding gs://cxr-model-artifacts-245304187636 \
+  --member="serviceAccount:github-actions@project-f595438b-e3f7-4aa0-b67.iam.gserviceaccount.com" \
   --role="roles/storage.objectViewer"
 ```
 

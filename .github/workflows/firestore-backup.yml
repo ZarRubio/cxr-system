@@ -28,13 +28,13 @@ jobs:
     steps:
       - uses: google-github-actions/auth@v3
         with:
-          workload_identity_provider: projects/730619653471/locations/global/workloadIdentityPools/github-actions/providers/github
-          service_account: github-actions@project-962d2332-8a63-46b3-92e.iam.gserviceaccount.com
+          workload_identity_provider: projects/245304187636/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: github-actions@project-f595438b-e3f7-4aa0-b67.iam.gserviceaccount.com
       - uses: google-github-actions/setup-gcloud@v2
       - name: Ensure schedule and inspect latest backup
         env:
           ACTION: ${{ github.event_name == 'push' && 'setup' || inputs.action || 'verify' }}
-          PROJECT_ID: project-962d2332-8a63-46b3-92e
+          PROJECT_ID: project-f595438b-e3f7-4aa0-b67
         shell: bash
         run: |
           set -euo pipefail

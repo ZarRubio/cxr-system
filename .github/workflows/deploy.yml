@@ -17,11 +17,11 @@ permissions:
   id-token: write
 
 env:
-  PROJECT_ID: project-962d2332-8a63-46b3-92e
+  PROJECT_ID: project-f595438b-e3f7-4aa0-b67
   REGION: us-central1
   REGISTRY: us-central1-docker.pkg.dev
   AR_REPO: cxr
-  GCS_MODELS_BUCKET: cxr-model-artifacts-730619653471
+  GCS_MODELS_BUCKET: cxr-model-artifacts-245304187636
 
 jobs:
   changes:
@@ -70,8 +70,8 @@ jobs:
       - id: auth
         uses: google-github-actions/auth@v3
         with:
-          workload_identity_provider: projects/730619653471/locations/global/workloadIdentityPools/github-actions/providers/github
-          service_account: github-actions@project-962d2332-8a63-46b3-92e.iam.gserviceaccount.com
+          workload_identity_provider: projects/245304187636/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: github-actions@project-f595438b-e3f7-4aa0-b67.iam.gserviceaccount.com
 
       - uses: google-github-actions/setup-gcloud@v2
 
@@ -177,8 +177,8 @@ jobs:
       - id: auth
         uses: google-github-actions/auth@v3
         with:
-          workload_identity_provider: projects/730619653471/locations/global/workloadIdentityPools/github-actions/providers/github
-          service_account: github-actions@project-962d2332-8a63-46b3-92e.iam.gserviceaccount.com
+          workload_identity_provider: projects/245304187636/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: github-actions@project-f595438b-e3f7-4aa0-b67.iam.gserviceaccount.com
 
       - uses: google-github-actions/setup-gcloud@v2
 
